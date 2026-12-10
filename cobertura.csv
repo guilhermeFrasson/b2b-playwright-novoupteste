@@ -1,0 +1,263 @@
+﻿ID;Título;Implementação;Dependência de fixture;Resultado;Arquivo
+B2B-001;Login com senha mascarada;Handler específico registrado;"Não; requer .env e massa base";NÃO EXECUTADO;lib/flows.cjs
+B2B-002;Campos obrigatórios no login;Handler específico registrado;"Não; requer .env e massa base";NÃO EXECUTADO;lib/flows.cjs
+B2B-003;Login e seleção inequívoca HOMCLI1;Handler específico registrado;"Não; requer .env e massa base";NÃO EXECUTADO;lib/flows.cjs
+B2B-004;Credenciais inválidas sem bloquear EXPERT;Handler específico registrado;"Não; requer .env e massa base";NÃO EXECUTADO;lib/flows.cjs
+B2B-005;Limiar de bloqueio de conta descartável;Handler específico registrado;Sim;NÃO EXECUTADO;lib/flows.cjs
+B2B-006;Conta já bloqueada;Handler específico registrado;Sim;NÃO EXECUTADO;lib/flows.cjs
+B2B-007;Logout e área protegida;Handler específico registrado;"Não; requer .env e massa base";NÃO EXECUTADO;lib/flows.cjs
+B2B-008;Troca de cliente sem mistura;Handler específico registrado;"Não; requer .env e massa base";NÃO EXECUTADO;lib/flows.cjs
+B2B-009;Busca exata de SKU;Handler específico registrado;"Não; requer .env e massa base";NÃO EXECUTADO;lib/flows.cjs
+B2B-010;Busca por descrição;Handler específico registrado;"Não; requer .env e massa base";NÃO EXECUTADO;lib/flows.cjs
+B2B-011;Filtro por marca;Handler específico registrado;"Não; requer .env e massa base";NÃO EXECUTADO;lib/flows.cjs
+B2B-012;Busca sem resultado;Handler específico registrado;"Não; requer .env e massa base";NÃO EXECUTADO;lib/flows.cjs
+B2B-013;Mínimo de caracteres na venda expressa;Handler específico registrado;"Não; requer .env e massa base";NÃO EXECUTADO;lib/flows.cjs
+B2B-014;Substituir busca anterior;Handler específico registrado;"Não; requer .env e massa base";NÃO EXECUTADO;lib/flows.cjs
+B2B-015;Hierarquia de categorias;Handler específico registrado;"Não; requer .env e massa base";NÃO EXECUTADO;lib/flows.cjs
+B2B-016;Ordenação, lista/grade e paginação;Handler específico registrado;Sim;NÃO EXECUTADO;lib/flows.cjs
+B2B-017;Tabela e estoque por cliente;Handler específico registrado;"Não; requer .env e massa base";NÃO EXECUTADO;lib/flows.cjs
+B2B-018;Unidades agora habilitadas;Handler específico registrado;"Não; requer .env e massa base";NÃO EXECUTADO;lib/flows.cjs
+B2B-019;Detalhe com ficha, foto e preço;Handler específico registrado;"Não; requer .env e massa base";NÃO EXECUTADO;lib/flows.cjs
+B2B-020;Zoom da foto;Handler específico registrado;"Não; requer .env e massa base";NÃO EXECUTADO;lib/flows.cjs
+B2B-021;Quantidade inicial e inclusão;Handler específico registrado;"Não; requer .env e massa base";NÃO EXECUTADO;lib/flows.cjs
+B2B-022;Primeiro incremento;Handler específico registrado;"Não; requer .env e massa base";NÃO EXECUTADO;lib/flows.cjs
+B2B-023;Incrementar até quatro;Handler específico registrado;"Não; requer .env e massa base";NÃO EXECUTADO;lib/flows.cjs
+B2B-024;Decremento e limite inferior;Handler específico registrado;"Não; requer .env e massa base";NÃO EXECUTADO;lib/flows.cjs
+B2B-025;Quantidade inválida;Handler específico registrado;"Não; requer .env e massa base";NÃO EXECUTADO;lib/flows.cjs
+B2B-026;Limite global versus específico;Handler específico registrado;"Não; requer .env e massa base";NÃO EXECUTADO;lib/flows.cjs
+B2B-027;Limite específico de venda;Handler específico registrado;"Não; requer .env e massa base";NÃO EXECUTADO;lib/flows.cjs
+B2B-028;Moeda e arredondamento com índices;Handler específico registrado;Sim;NÃO EXECUTADO;lib/flows.cjs
+B2B-029;Faixas de quantidade;Handler específico registrado;"Não; requer .env e massa base";NÃO EXECUTADO;lib/flows.cjs
+B2B-030;Abaixo da primeira faixa;Handler específico registrado;Sim;NÃO EXECUTADO;lib/flows.cjs
+B2B-031;Adicionar quatro unidades;Handler específico registrado;"Não; requer .env e massa base";NÃO EXECUTADO;lib/flows.cjs
+B2B-032;Persistência de identidade e quantidade;Handler específico registrado;"Não; requer .env e massa base";NÃO EXECUTADO;lib/flows.cjs
+B2B-033;Incluir SKU já existente;Handler específico registrado;Sim;NÃO EXECUTADO;lib/flows.cjs
+B2B-034;Editar quantidade;Handler específico registrado;"Não; requer .env e massa base";NÃO EXECUTADO;lib/flows.cjs
+B2B-035;Remover último item;Handler específico registrado;"Não; requer .env e massa base";NÃO EXECUTADO;lib/flows.cjs
+B2B-036;Persistência após novo login;Handler específico registrado;"Não; requer .env e massa base";NÃO EXECUTADO;lib/flows.cjs
+B2B-037;SKU e observação no checkout;Handler específico registrado;"Não; requer .env e massa base";NÃO EXECUTADO;lib/flows.cjs
+B2B-038;Importação XLSX;Handler específico registrado;Sim;NÃO EXECUTADO;lib/flows.cjs
+B2B-039;Endereço determina entrega;Handler específico registrado;"Não; requer .env e massa base";NÃO EXECUTADO;lib/flows.cjs
+B2B-040;Frete base de entrega;Handler específico registrado;"Não; requer .env e massa base";NÃO EXECUTADO;lib/flows.cjs
+B2B-041;Retirada gratuita;Handler específico registrado;"Não; requer .env e massa base";NÃO EXECUTADO;lib/flows.cjs
+B2B-042;Carrinho misto elegível;Handler específico registrado;"Não; requer .env e massa base";NÃO EXECUTADO;lib/flows.cjs
+B2B-043;Escolha manual de transportadora desligada;Handler específico registrado;"Não; requer .env e massa base";NÃO EXECUTADO;lib/flows.cjs
+B2B-044;Transportadora da modalidade;Handler específico registrado;"Não; requer .env e massa base";NÃO EXECUTADO;lib/flows.cjs
+B2B-045;Fallback sem vínculo;Handler específico registrado;Sim;NÃO EXECUTADO;lib/flows.cjs
+B2B-046;Reavaliar frete ao editar carrinho;Handler específico registrado;"Não; requer .env e massa base";NÃO EXECUTADO;lib/flows.cjs
+B2B-047;Independência das modalidades;Handler específico registrado;"Não; requer .env e massa base";NÃO EXECUTADO;lib/flows.cjs
+B2B-048;Calendário e corte;Handler específico registrado;"Não; requer .env e massa base";NÃO EXECUTADO;lib/flows.cjs
+B2B-049;Frete modo Exceção;Handler específico registrado;Sim;NÃO EXECUTADO;lib/flows.cjs
+B2B-050;Pagamento manual e índices;Handler específico registrado;"Não; requer .env e massa base";NÃO EXECUTADO;lib/flows.cjs
+B2B-051;Pedido normal por local/tipo;Handler específico registrado;"Não; requer .env e massa base";NÃO EXECUTADO;lib/flows.cjs
+B2B-052;Persistência da transportadora;Handler específico registrado;"Não; requer .env e massa base";NÃO EXECUTADO;lib/flows.cjs
+B2B-053;Duplo clique na confirmação;Handler específico registrado;"Não; requer .env e massa base";NÃO EXECUTADO;lib/flows.cjs
+B2B-054;Histórico por cliente;Handler específico registrado;"Não; requer .env e massa base";NÃO EXECUTADO;lib/flows.cjs
+B2B-055;Cópia de pedido;Handler específico registrado;"Não; requer .env e massa base";NÃO EXECUTADO;lib/flows.cjs
+B2B-056;Favoritos persistidos;Handler específico registrado;"Não; requer .env e massa base";NÃO EXECUTADO;lib/flows.cjs
+B2B-057;Mínimos por dimensão;Handler específico registrado;Sim;NÃO EXECUTADO;lib/flows.cjs
+B2B-058;Histórico por quantidade/período;Handler específico registrado;Sim;NÃO EXECUTADO;lib/flows.cjs
+B2B-059;Autocadastro conforme configuração;Handler específico registrado;"Não; requer .env e massa base";NÃO EXECUTADO;lib/flows.cjs
+B2B-060;Minha Conta e endereços habilitados;Handler específico registrado;"Não; requer .env e massa base";NÃO EXECUTADO;lib/flows.cjs
+B2B-061;Brinde,encomenda e conversão ativos;Handler específico registrado;"Não; requer .env e massa base";NÃO EXECUTADO;lib/flows.cjs
+B2B-062;Estoque com reserva habilitada;Handler específico registrado;"Não; requer .env e massa base";NÃO EXECUTADO;lib/flows.cjs
+B2B-063;Zero estoque no modo 119;Handler específico registrado;"Não; requer .env e massa base";NÃO EXECUTADO;lib/flows.cjs
+B2B-064;Recorrência futura;Handler específico registrado;"Não; requer .env e massa base";NÃO EXECUTADO;lib/flows.cjs
+B2B-065;Cupons separados da recuperação;Handler específico registrado;"Não; requer .env e massa base";NÃO EXECUTADO;lib/flows.cjs
+B2B-066;Tela de login com acesso anônimo desativado;Handler específico registrado;"Não; requer .env e massa base";NÃO EXECUTADO;lib/flows.cjs
+B2B-067;Catálogo exige login com PRM118 desativado;Handler específico registrado;"Não; requer .env e massa base";NÃO EXECUTADO;lib/flows.cjs
+B2B-068;Admin protegido no modo público;Handler específico registrado;"PRM118 usa=S; BLOQUEADO no ambiente atual usa=N";NÃO EXECUTADO;lib/flows.cjs
+B2B-069;Preço e estoque públicos;Handler específico registrado;"PRM118 usa=S; BLOQUEADO no ambiente atual usa=N";NÃO EXECUTADO;lib/flows.cjs
+B2B-070;Pedido alheio no modo público;Handler específico registrado;"PRM118 usa=S; BLOQUEADO no ambiente atual usa=N";NÃO EXECUTADO;lib/flows.cjs
+B2B-071;Público para autenticado;Handler específico registrado;"PRM118 usa=S; BLOQUEADO no ambiente atual usa=N";NÃO EXECUTADO;lib/flows.cjs
+B2B-072;Autenticado para público;Handler específico registrado;"PRM118 usa=S; BLOQUEADO no ambiente atual usa=N";NÃO EXECUTADO;lib/flows.cjs
+B2B-073;URL direta fora do grupo;Handler específico registrado;"PRM118 usa=S; BLOQUEADO no ambiente atual usa=N";NÃO EXECUTADO;lib/flows.cjs
+B2B-074;Política sem aceite implícito;Handler específico registrado;Sim;NÃO EXECUTADO;lib/flows.cjs
+B2B-075;Recusar política;Handler específico registrado;Sim;NÃO EXECUTADO;lib/flows.cjs
+B2B-076;Aceite persistido;Handler específico registrado;Sim;NÃO EXECUTADO;lib/flows.cjs
+B2B-077;Termos de recorrência;Handler específico registrado;"Não; requer .env e massa base";NÃO EXECUTADO;lib/flows.cjs
+B2B-078;Termos replicados;Handler específico registrado;"Não; requer .env e massa base";NÃO EXECUTADO;lib/flows.cjs
+B2B-079;Produto bloqueado;Handler específico registrado;"Não; requer .env e massa base";NÃO EXECUTADO;lib/flows.cjs
+B2B-080;Peso por unidade;Handler específico registrado;"Não; requer .env e massa base";NÃO EXECUTADO;lib/flows.cjs
+B2B-081;Referência do produto;Handler específico registrado;"Não; requer .env e massa base";NÃO EXECUTADO;lib/flows.cjs
+B2B-082;Destaque de produto;Handler específico registrado;"Não; requer .env e massa base";NÃO EXECUTADO;lib/flows.cjs
+B2B-083;Preço anterior;Handler específico registrado;"Não; requer .env e massa base";NÃO EXECUTADO;lib/flows.cjs
+B2B-084;Compartilhar por cópia;Handler específico registrado;"Não; requer .env e massa base";NÃO EXECUTADO;lib/flows.cjs
+B2B-085;Canais sociais desligados;Handler específico registrado;"Não; requer .env e massa base";NÃO EXECUTADO;lib/flows.cjs
+B2B-086;Foto no mobile;Handler específico registrado;"Não; requer .env e massa base";NÃO EXECUTADO;lib/flows.cjs
+B2B-087;SKU entre telas;Handler específico registrado;"Não; requer .env e massa base";NÃO EXECUTADO;lib/flows.cjs
+B2B-088;Audiência do banner;Handler específico registrado;"Não; requer .env e massa base";NÃO EXECUTADO;lib/flows.cjs
+B2B-089;Rotação de banners;Handler específico registrado;"Não; requer .env e massa base";NÃO EXECUTADO;lib/flows.cjs
+B2B-090;Link interno do banner;Handler específico registrado;"Não; requer .env e massa base";NÃO EXECUTADO;lib/flows.cjs
+B2B-091;Resolução responsiva;Handler específico registrado;"Não; requer .env e massa base";NÃO EXECUTADO;lib/flows.cjs
+B2B-092;Carrossel dinâmico;Handler específico registrado;"Não; requer .env e massa base";NÃO EXECUTADO;lib/flows.cjs
+B2B-093;Navegação do carrossel;Handler específico registrado;"Não; requer .env e massa base";NÃO EXECUTADO;lib/flows.cjs
+B2B-094;Audiência pública;Handler específico registrado;"PRM118 usa=S; BLOQUEADO no ambiente atual usa=N";NÃO EXECUTADO;lib/flows.cjs
+B2B-095;Relevância por perfil;Handler específico registrado;"Não; requer .env e massa base";NÃO EXECUTADO;lib/flows.cjs
+B2B-096;Para Você nas telas;Handler específico registrado;"Não; requer .env e massa base";NÃO EXECUTADO;lib/flows.cjs
+B2B-097;Histórico e giro;Handler específico registrado;"Não; requer .env e massa base";NÃO EXECUTADO;lib/flows.cjs
+B2B-098;Complementares;Handler específico registrado;"Não; requer .env e massa base";NÃO EXECUTADO;lib/flows.cjs
+B2B-099;Sugestão promocional;Handler específico registrado;"Não; requer .env e massa base";NÃO EXECUTADO;lib/flows.cjs
+B2B-100;Similares do produto;Handler específico registrado;"Não; requer .env e massa base";NÃO EXECUTADO;lib/flows.cjs
+B2B-101;Limite de sugestões;Handler específico registrado;"Não; requer .env e massa base";NÃO EXECUTADO;lib/flows.cjs
+B2B-102;Oferta por departamento;Handler específico registrado;"Não; requer .env e massa base";NÃO EXECUTADO;lib/flows.cjs
+B2B-103;Prioridade dos blocos;Handler específico registrado;"Não; requer .env e massa base";NÃO EXECUTADO;lib/flows.cjs
+B2B-104;Título a vencer;Handler específico registrado;"Não; requer .env e massa base";NÃO EXECUTADO;lib/flows.cjs
+B2B-105;Vencido quitado;Handler específico registrado;"Não; requer .env e massa base";NÃO EXECUTADO;lib/flows.cjs
+B2B-106;Vencido aberto;Handler específico registrado;"Não; requer .env e massa base";NÃO EXECUTADO;lib/flows.cjs
+B2B-107;Crédito suficiente;Handler específico registrado;"Não; requer .env e massa base";NÃO EXECUTADO;lib/flows.cjs
+B2B-108;Crédito insuficiente;Handler específico registrado;"Não; requer .env e massa base";NÃO EXECUTADO;lib/flows.cjs
+B2B-109;Limites no cabeçalho;Handler específico registrado;"Não; requer .env e massa base";NÃO EXECUTADO;lib/flows.cjs
+B2B-110;Limite consignado;Handler específico registrado;"Não; requer .env e massa base";NÃO EXECUTADO;lib/flows.cjs
+B2B-111;Bonificação líquida;Handler específico registrado;"Não; requer .env e massa base";NÃO EXECUTADO;lib/flows.cjs
+B2B-112;Bonificação isolada;Handler específico registrado;"Não; requer .env e massa base";NÃO EXECUTADO;lib/flows.cjs
+B2B-113;Cashback vigente;Handler específico registrado;"Não; requer .env e massa base";NÃO EXECUTADO;lib/flows.cjs
+B2B-114;Cashback abaixo do mínimo;Handler específico registrado;"Não; requer .env e massa base";NÃO EXECUTADO;lib/flows.cjs
+B2B-115;Cashback acima do saldo;Handler específico registrado;"Não; requer .env e massa base";NÃO EXECUTADO;lib/flows.cjs
+B2B-116;Cashback no saldo exato;Handler específico registrado;"Não; requer .env e massa base";NÃO EXECUTADO;lib/flows.cjs
+B2B-117;Remoção de cashback;Handler específico registrado;"Não; requer .env e massa base";NÃO EXECUTADO;lib/flows.cjs
+B2B-118;IPI tributado;Handler específico registrado;"Não; requer .env e massa base";NÃO EXECUTADO;lib/flows.cjs
+B2B-119;Produto sem IPI;Handler específico registrado;"Não; requer .env e massa base";NÃO EXECUTADO;lib/flows.cjs
+B2B-120;ST tabelada;Handler específico registrado;Sim;NÃO EXECUTADO;lib/flows.cjs
+B2B-121;ICMS destacado;Handler específico registrado;"Não; requer .env e massa base";NÃO EXECUTADO;lib/flows.cjs
+B2B-122;Optante Simples;Handler específico registrado;Sim;NÃO EXECUTADO;lib/flows.cjs
+B2B-123;Subtotal ST;Handler específico registrado;Sim;NÃO EXECUTADO;lib/flows.cjs
+B2B-124;Índice da tabela;Handler específico registrado;Sim;NÃO EXECUTADO;lib/flows.cjs
+B2B-125;Índices do cliente;Handler específico registrado;Sim;NÃO EXECUTADO;lib/flows.cjs
+B2B-126;Condição 30 dias;Handler específico registrado;Sim;NÃO EXECUTADO;lib/flows.cjs
+B2B-127;Venda versus consignação;Handler específico registrado;Sim;NÃO EXECUTADO;lib/flows.cjs
+B2B-128;Rede do cliente 2;Handler específico registrado;Sim;NÃO EXECUTADO;lib/flows.cjs
+B2B-129;Caixa e arredondamento;Handler específico registrado;Sim;NÃO EXECUTADO;lib/flows.cjs
+B2B-130;Destaque de condição não habilita venda;Handler específico registrado;"Não; requer .env e massa base";NÃO EXECUTADO;lib/flows.cjs
+B2B-131;Brinde elegível;Handler específico registrado;"Não; requer .env e massa base";NÃO EXECUTADO;lib/flows.cjs
+B2B-132;Produto comum como brinde;Handler específico registrado;"Não; requer .env e massa base";NÃO EXECUTADO;lib/flows.cjs
+B2B-133;Teto do benefício;Handler específico registrado;Sim;NÃO EXECUTADO;lib/flows.cjs
+B2B-134;Redução da base do brinde;Handler específico registrado;Sim;NÃO EXECUTADO;lib/flows.cjs
+B2B-135;Remover brinde;Handler específico registrado;Sim;NÃO EXECUTADO;lib/flows.cjs
+B2B-136;Local padrão HOMCLI2;Handler específico registrado;"Não; requer .env e massa base";NÃO EXECUTADO;lib/flows.cjs
+B2B-137;Estoque baixo no segundoCD;Handler específico registrado;"Não; requer .env e massa base";NÃO EXECUTADO;lib/flows.cjs
+B2B-138;Consignação permitida;Handler específico registrado;"Não; requer .env e massa base";NÃO EXECUTADO;lib/flows.cjs
+B2B-139;Consignação proibida no produto;Handler específico registrado;"Não; requer .env e massa base";NÃO EXECUTADO;lib/flows.cjs
+B2B-140;TrocaVNpara CN;Handler específico registrado;"Não; requer .env e massa base";NÃO EXECUTADO;lib/flows.cjs
+B2B-141;Troca de depósito;Handler específico registrado;"Não; requer .env e massa base";NÃO EXECUTADO;lib/flows.cjs
+B2B-142;Encomenda sem saldo;Handler específico registrado;"Não; requer .env e massa base";NÃO EXECUTADO;lib/flows.cjs
+B2B-143;Bloqueio independente do tipo;Handler específico registrado;"Não; requer .env e massa base";NÃO EXECUTADO;lib/flows.cjs
+B2B-144;Itens da recorrência base;Handler específico registrado;"Não; requer .env e massa base";NÃO EXECUTADO;lib/flows.cjs
+B2B-145;Obrigatórios da recorrência;Handler específico registrado;"Não; requer .env e massa base";NÃO EXECUTADO;lib/flows.cjs
+B2B-146;Início mínimo;Handler específico registrado;Sim;NÃO EXECUTADO;lib/flows.cjs
+B2B-147;Fim antes do início;Handler específico registrado;Sim;NÃO EXECUTADO;lib/flows.cjs
+B2B-148;Semanal segunda;Handler específico registrado;"Não; requer .env e massa base";NÃO EXECUTADO;lib/flows.cjs
+B2B-149;Aviso interno sem e-mail;Handler específico registrado;"Não; requer .env e massa base";NÃO EXECUTADO;lib/flows.cjs
+B2B-150;Cancelar edição;Handler específico registrado;"Não; requer .env e massa base";NÃO EXECUTADO;lib/flows.cjs
+B2B-151;Job permanece desligado;Handler específico registrado;"Não; requer .env e massa base";NÃO EXECUTADO;lib/flows.cjs
+B2B-152;Dois rastreios;Handler específico registrado;"Não; requer .env e massa base";NÃO EXECUTADO;lib/flows.cjs
+B2B-153;Página do rastreio;Handler específico registrado;"Não; requer .env e massa base";NÃO EXECUTADO;lib/flows.cjs
+B2B-154;Rastreio de outro cliente;Handler específico registrado;"Não; requer .env e massa base";NÃO EXECUTADO;lib/flows.cjs
+B2B-155;Totais históricos preservados;Handler específico registrado;"Não; requer .env e massa base";NÃO EXECUTADO;lib/flows.cjs
+B2B-156;Identidade do feed;Handler específico registrado;Sim;NÃO EXECUTADO;lib/flows.cjs
+B2B-157;ID com empresa;Handler específico registrado;Sim;NÃO EXECUTADO;lib/flows.cjs
+B2B-158;Ausência de dados privados no feed;Handler específico registrado;Sim;NÃO EXECUTADO;lib/flows.cjs
+B2B-159;Feed não compra;Handler específico registrado;Sim;NÃO EXECUTADO;lib/flows.cjs
+B2B-160;Cupom inexistente;Handler específico registrado;"Não; requer .env e massa base";NÃO EXECUTADO;lib/flows.cjs
+B2B-161;Remoção do cupom;Handler específico registrado;"Não; requer .env e massa base";NÃO EXECUTADO;lib/flows.cjs
+B2B-162;Troca de cupom;Handler específico registrado;"Não; requer .env e massa base";NÃO EXECUTADO;lib/flows.cjs
+B2B-163;Cupom após editar quantidade;Handler específico registrado;"Não; requer .env e massa base";NÃO EXECUTADO;lib/flows.cjs
+B2B-164;Cupom após trocar cliente;Handler específico registrado;"Não; requer .env e massa base";NÃO EXECUTADO;lib/flows.cjs
+B2B-165;Oferta programada;Handler específico registrado;Sim;NÃO EXECUTADO;lib/flows.cjs
+B2B-166;Total programado insuficiente;Handler específico registrado;Sim;NÃO EXECUTADO;lib/flows.cjs
+B2B-167;Parcela insuficiente;Handler específico registrado;Sim;NÃO EXECUTADO;lib/flows.cjs
+B2B-168;Duas entregas mínimas;Handler específico registrado;Sim;NÃO EXECUTADO;lib/flows.cjs
+B2B-169;Data fora da janela;Handler específico registrado;Sim;NÃO EXECUTADO;lib/flows.cjs
+B2B-170;Programado com modo 119;Handler específico registrado;Sim;NÃO EXECUTADO;lib/flows.cjs
+B2B-171;SKU desconhecido;Handler específico registrado;Sim;NÃO EXECUTADO;lib/flows.cjs
+B2B-172;Produto bloqueado importado;Handler específico registrado;Sim;NÃO EXECUTADO;lib/flows.cjs
+B2B-173;Quantidade inválida no arquivo;Handler específico registrado;Sim;NÃO EXECUTADO;lib/flows.cjs
+B2B-174;Caixa no arquivo;Handler específico registrado;Sim;NÃO EXECUTADO;lib/flows.cjs
+B2B-175;Linhas duplicadas;Handler específico registrado;Sim;NÃO EXECUTADO;lib/flows.cjs
+B2B-176;Arquivo vazio/formato errado;Handler específico registrado;Sim;NÃO EXECUTADO;lib/flows.cjs
+B2B-177;Importação parcialmente inválida;Handler específico registrado;Sim;NÃO EXECUTADO;lib/flows.cjs
+B2B-178;Reserva única após fechamento;Handler específico registrado;"Não; requer .env e massa base";NÃO EXECUTADO;lib/flows.cjs
+B2B-179;Cancelamento libera reserva;Handler específico registrado;Sim;NÃO EXECUTADO;lib/flows.cjs
+B2B-180;Alteração de reserva;Handler específico registrado;Sim;NÃO EXECUTADO;lib/flows.cjs
+B2B-181;Reserva inativa;Handler específico registrado;Sim;NÃO EXECUTADO;lib/flows.cjs
+B2B-182;Concorrência pelo último saldo;Handler específico registrado;Sim;NÃO EXECUTADO;lib/flows.cjs
+B2B-183;Recarregar sucesso;Handler específico registrado;"Não; requer .env e massa base";NÃO EXECUTADO;lib/flows.cjs
+B2B-184;Retentativa após resposta perdida;Handler específico registrado;Sim;NÃO EXECUTADO;lib/flows.cjs
+B2B-185;Caminhos de configuração;Handler específico registrado;"Não; requer .env e massa base";NÃO EXECUTADO;lib/flows.cjs
+B2B-186;URLs do ambiente;Handler específico registrado;"Não; requer .env e massa base";NÃO EXECUTADO;lib/flows.cjs
+B2B-187;Gateway desativado;Handler específico registrado;"Não; requer .env e massa base";NÃO EXECUTADO;lib/flows.cjs
+B2B-188;Importador sem monitor;Handler específico registrado;"Não; requer .env e massa base";NÃO EXECUTADO;lib/flows.cjs
+B2B-189;Janela de duplicidade;Handler específico registrado;"Não; requer .env e massa base";NÃO EXECUTADO;lib/flows.cjs
+B2B-190;Saudação do cliente;Handler específico registrado;"Não; requer .env e massa base";NÃO EXECUTADO;lib/flows.cjs
+B2B-191;Cancelar troca de cliente;Handler específico registrado;"Não; requer .env e massa base";NÃO EXECUTADO;lib/flows.cjs
+B2B-192;Cancelar saída;Handler específico registrado;"Não; requer .env e massa base";NÃO EXECUTADO;lib/flows.cjs
+B2B-193;Duas abas de clientes distintos;Handler específico registrado;"Não; requer .env e massa base";NÃO EXECUTADO;lib/flows.cjs
+B2B-194;Teclado no checkout;Handler específico registrado;"Não; requer .env e massa base";NÃO EXECUTADO;lib/flows.cjs
+B2B-195;Voltar do checkout;Handler específico registrado;"Não; requer .env e massa base";NÃO EXECUTADO;lib/flows.cjs
+B2B-196;Rede falha no carrinho;Handler específico registrado;Sim;NÃO EXECUTADO;lib/flows.cjs
+B2B-197;HOMP001: quantidade 4;Handler específico registrado;Sim;NÃO EXECUTADO;lib/flows.cjs
+B2B-198;HOMP001: quantidade 5;Handler específico registrado;"Não; requer .env e massa base";NÃO EXECUTADO;lib/flows.cjs
+B2B-199;HOMP001: quantidade 6;Handler específico registrado;"Não; requer .env e massa base";NÃO EXECUTADO;lib/flows.cjs
+B2B-200;HOMP001: quantidade 9;Handler específico registrado;"Não; requer .env e massa base";NÃO EXECUTADO;lib/flows.cjs
+B2B-201;HOMP001: quantidade 10;Handler específico registrado;"Não; requer .env e massa base";NÃO EXECUTADO;lib/flows.cjs
+B2B-202;HOMP001: quantidade 11;Handler específico registrado;"Não; requer .env e massa base";NÃO EXECUTADO;lib/flows.cjs
+B2B-203;HOMP001: quantidade 19;Handler específico registrado;"Não; requer .env e massa base";NÃO EXECUTADO;lib/flows.cjs
+B2B-204;HOMP001: quantidade 20;Handler específico registrado;"Não; requer .env e massa base";NÃO EXECUTADO;lib/flows.cjs
+B2B-205;HOMP001: quantidade 21;Handler específico registrado;"Não; requer .env e massa base";NÃO EXECUTADO;lib/flows.cjs
+B2B-206;Peso total 4.99 kg;Handler específico registrado;Sim;NÃO EXECUTADO;lib/flows.cjs
+B2B-207;Peso total 5 kg;Handler específico registrado;Sim;NÃO EXECUTADO;lib/flows.cjs
+B2B-208;Peso total 5.01 kg;Handler específico registrado;Sim;NÃO EXECUTADO;lib/flows.cjs
+B2B-209;Peso total 9.99 kg;Handler específico registrado;Sim;NÃO EXECUTADO;lib/flows.cjs
+B2B-210;Peso total 10 kg;Handler específico registrado;Sim;NÃO EXECUTADO;lib/flows.cjs
+B2B-211;Peso total 10.01 kg;Handler específico registrado;Sim;NÃO EXECUTADO;lib/flows.cjs
+B2B-212;Peso total 24.99 kg;Handler específico registrado;Sim;NÃO EXECUTADO;lib/flows.cjs
+B2B-213;Peso total 25 kg;Handler específico registrado;Sim;NÃO EXECUTADO;lib/flows.cjs
+B2B-214;Peso total 25.01 kg;Handler específico registrado;Sim;NÃO EXECUTADO;lib/flows.cjs
+B2B-215;entrega HOMENT: base R$ 49.99;Handler específico registrado;Sim;NÃO EXECUTADO;lib/flows.cjs
+B2B-216;entrega HOMENT: base R$ 50.00;Handler específico registrado;Sim;NÃO EXECUTADO;lib/flows.cjs
+B2B-217;entrega HOMENT: base R$ 50.01;Handler específico registrado;Sim;NÃO EXECUTADO;lib/flows.cjs
+B2B-218;marca HOMM1: base R$ 24.99;Handler específico registrado;Sim;NÃO EXECUTADO;lib/flows.cjs
+B2B-219;marca HOMM1: base R$ 25.00;Handler específico registrado;Sim;NÃO EXECUTADO;lib/flows.cjs
+B2B-220;marca HOMM1: base R$ 25.01;Handler específico registrado;Sim;NÃO EXECUTADO;lib/flows.cjs
+B2B-221;linha HOMF2LIN: base R$ 39.99;Handler específico registrado;Sim;NÃO EXECUTADO;lib/flows.cjs
+B2B-222;linha HOMF2LIN: base R$ 40.00;Handler específico registrado;Sim;NÃO EXECUTADO;lib/flows.cjs
+B2B-223;linha HOMF2LIN: base R$ 40.01;Handler específico registrado;Sim;NÃO EXECUTADO;lib/flows.cjs
+B2B-224;produto HOMP008: base R$ 19.99;Handler específico registrado;Sim;NÃO EXECUTADO;lib/flows.cjs
+B2B-225;produto HOMP008: base R$ 20.00;Handler específico registrado;Sim;NÃO EXECUTADO;lib/flows.cjs
+B2B-226;produto HOMP008: base R$ 20.01;Handler específico registrado;Sim;NÃO EXECUTADO;lib/flows.cjs
+B2B-227;Frete grátis: base R$ 299.99;Handler específico registrado;Sim;NÃO EXECUTADO;lib/flows.cjs
+B2B-228;Frete grátis: base R$ 300.00;Handler específico registrado;Sim;NÃO EXECUTADO;lib/flows.cjs
+B2B-229;Frete grátis: base R$ 300.01;Handler específico registrado;Sim;NÃO EXECUTADO;lib/flows.cjs
+B2B-230;HOMP011 local 1: solicitar 2;Handler específico registrado;"Não; requer .env e massa base";NÃO EXECUTADO;lib/flows.cjs
+B2B-231;HOMP011 local 1: solicitar 3;Handler específico registrado;"Não; requer .env e massa base";NÃO EXECUTADO;lib/flows.cjs
+B2B-232;HOMP011 local 1: solicitar 4;Handler específico registrado;"Não; requer .env e massa base";NÃO EXECUTADO;lib/flows.cjs
+B2B-233;HOMP011 local HOMCD2: solicitar 1;Handler específico registrado;"Não; requer .env e massa base";NÃO EXECUTADO;lib/flows.cjs
+B2B-234;HOMP011 local HOMCD2: solicitar 2;Handler específico registrado;"Não; requer .env e massa base";NÃO EXECUTADO;lib/flows.cjs
+B2B-235;HOMP011 local HOMCD2: solicitar 3;Handler específico registrado;"Não; requer .env e massa base";NÃO EXECUTADO;lib/flows.cjs
+B2B-236;HOM5 para HOMCLI1;Handler específico registrado;"Não; requer .env e massa base";NÃO EXECUTADO;lib/flows.cjs
+B2B-237;HOM10REAIS para HOMCLI1;Handler específico registrado;"Não; requer .env e massa base";NÃO EXECUTADO;lib/flows.cjs
+B2B-238;HOMVENCIDO para HOMCLI1;Handler específico registrado;"Não; requer .env e massa base";NÃO EXECUTADO;lib/flows.cjs
+B2B-239;HOM5 para HOMCLI2;Handler específico registrado;"Não; requer .env e massa base";NÃO EXECUTADO;lib/flows.cjs
+B2B-240;HOM10REAIS para HOMCLI2;Handler específico registrado;"Não; requer .env e massa base";NÃO EXECUTADO;lib/flows.cjs
+B2B-241;HOMVENCIDO para HOMCLI2;Handler específico registrado;"Não; requer .env e massa base";NÃO EXECUTADO;lib/flows.cjs
+B2B-242;HOM5 para HOMCLI3;Handler específico registrado;"Não; requer .env e massa base";NÃO EXECUTADO;lib/flows.cjs
+B2B-243;HOM10REAIS para HOMCLI3;Handler específico registrado;"Não; requer .env e massa base";NÃO EXECUTADO;lib/flows.cjs
+B2B-244;HOMVENCIDO para HOMCLI3;Handler específico registrado;"Não; requer .env e massa base";NÃO EXECUTADO;lib/flows.cjs
+B2B-245;HOM5 para HOMCLI4;Handler específico registrado;"Não; requer .env e massa base";NÃO EXECUTADO;lib/flows.cjs
+B2B-246;HOM10REAIS para HOMCLI4;Handler específico registrado;"Não; requer .env e massa base";NÃO EXECUTADO;lib/flows.cjs
+B2B-247;HOMVENCIDO para HOMCLI4;Handler específico registrado;"Não; requer .env e massa base";NÃO EXECUTADO;lib/flows.cjs
+B2B-248;HOMCLI1/VN/HOMUN/HOMENT;Handler específico registrado;Sim;NÃO EXECUTADO;lib/flows.cjs
+B2B-249;HOMCLI1/CN/HOMCX/HOMRET;Handler específico registrado;Sim;NÃO EXECUTADO;lib/flows.cjs
+B2B-250;HOMCLI2/VN/HOMCX/HOMENT;Handler específico registrado;Sim;NÃO EXECUTADO;lib/flows.cjs
+B2B-251;HOMCLI2/CN/HOMUN/HOMRET;Handler específico registrado;Sim;NÃO EXECUTADO;lib/flows.cjs
+B2B-252;HOMCLI3/VN/HOMUN/HOMRET;Handler específico registrado;Sim;NÃO EXECUTADO;lib/flows.cjs
+B2B-253;HOMCLI4/VN/HOMCX/HOMENT;Handler específico registrado;Sim;NÃO EXECUTADO;lib/flows.cjs
+B2B-254;Solicitação de recuperação;Handler específico registrado;Sim;NÃO EXECUTADO;lib/flows.cjs
+B2B-255;Token inválido ou expirado;Handler específico registrado;Sim;NÃO EXECUTADO;lib/flows.cjs
+B2B-256;Senha fora da política;Handler específico registrado;Sim;NÃO EXECUTADO;lib/flows.cjs
+B2B-257;Token de uso único;Handler específico registrado;Sim;NÃO EXECUTADO;lib/flows.cjs
+B2B-258;Disponibilidade de config Peso Pallet (PRM5);Handler específico registrado;"Não; requer .env e massa base";NÃO EXECUTADO;lib/flows.cjs
+B2B-259;Disponibilidade de config Volume Pallet (PRM6);Handler específico registrado;"Não; requer .env e massa base";NÃO EXECUTADO;lib/flows.cjs
+B2B-260;Disponibilidade de usa Produto Pallet (PRM70);Handler específico registrado;"Não; requer .env e massa base";NÃO EXECUTADO;lib/flows.cjs
+B2B-261;Disponibilidade de config Mensagem Economia (PRM74);Handler específico registrado;"Não; requer .env e massa base";NÃO EXECUTADO;lib/flows.cjs
+B2B-262;Disponibilidade de config Desconto Promocional (PRM82);Handler específico registrado;"Não; requer .env e massa base";NÃO EXECUTADO;lib/flows.cjs

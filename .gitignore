@@ -1,0 +1,28 @@
+# Dependencias e configuracao local
+node_modules/
+.env
+.env.*
+!.env.example
+fixtures/*.local.json
+
+# Relatorios e evidencias de execucao
+playwright-report/
+test-results/
+allure-results/
+allure-report/
+report-history/
+relatorios/
+blob-report/
+resultados.json
+falhas-atuais.md
+
+# Diagnosticos e arquivos temporarios
+/tmp-*
+/work/
+*.log
+
+# Preferencias locais de editores e sistema
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

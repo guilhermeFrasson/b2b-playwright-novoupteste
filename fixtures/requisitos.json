@@ -1,0 +1,724 @@
+{
+  "B2B-005": {
+    "fields": [
+      "email",
+      "password",
+      "limit"
+    ],
+    "reason": "Conta descartável e limiar efetivo; nunca usar EXPERT."
+  },
+  "B2B-006": {
+    "fields": [
+      "email",
+      "password",
+      "limit"
+    ],
+    "reason": "Conta descartável e limiar efetivo; nunca usar EXPERT."
+  },
+  "B2B-016": {
+    "fields": [
+      "orderSelector",
+      "ascendingLabel",
+      "descendingLabel"
+    ],
+    "reason": "Identificar o dropdown e os rótulos de ordem desta customização."
+  },
+  "B2B-028": {
+    "fields": [
+      "expectedUnit",
+      "priceSelector",
+      "customer",
+      "quantity",
+      "unit",
+      "type"
+    ],
+    "reason": "Oráculo numérico independente que considere a ordem documentada de índices/descontos/tributos. expectedTotal/totalSelector opcionais."
+  },
+  "B2B-124": {
+    "fields": [
+      "expectedUnit",
+      "priceSelector",
+      "customer",
+      "quantity",
+      "unit",
+      "type"
+    ],
+    "reason": "Oráculo numérico independente que considere a ordem documentada de índices/descontos/tributos. expectedTotal/totalSelector opcionais."
+  },
+  "B2B-125": {
+    "fields": [
+      "expectedUnit",
+      "priceSelector",
+      "customer",
+      "quantity",
+      "unit",
+      "type"
+    ],
+    "reason": "Oráculo numérico independente que considere a ordem documentada de índices/descontos/tributos. expectedTotal/totalSelector opcionais."
+  },
+  "B2B-126": {
+    "fields": [
+      "expectedUnit",
+      "priceSelector",
+      "customer",
+      "quantity",
+      "unit",
+      "type"
+    ],
+    "reason": "Oráculo numérico independente que considere a ordem documentada de índices/descontos/tributos. expectedTotal/totalSelector opcionais."
+  },
+  "B2B-127": {
+    "fields": [
+      "expectedUnit",
+      "priceSelector",
+      "customer",
+      "quantity",
+      "unit",
+      "type"
+    ],
+    "reason": "Oráculo numérico independente que considere a ordem documentada de índices/descontos/tributos. expectedTotal/totalSelector opcionais."
+  },
+  "B2B-128": {
+    "fields": [
+      "expectedUnit",
+      "priceSelector",
+      "customer",
+      "quantity",
+      "unit",
+      "type"
+    ],
+    "reason": "Oráculo numérico independente que considere a ordem documentada de índices/descontos/tributos. expectedTotal/totalSelector opcionais."
+  },
+  "B2B-129": {
+    "fields": [
+      "expectedUnit",
+      "priceSelector",
+      "customer",
+      "quantity",
+      "unit",
+      "type"
+    ],
+    "reason": "Oráculo numérico independente que considere a ordem documentada de índices/descontos/tributos. expectedTotal/totalSelector opcionais."
+  },
+  "B2B-030": {
+    "fields": [
+      "expectedDiscountPct"
+    ],
+    "reason": "Regra abaixo da primeira faixa ainda precisa de decisão documental."
+  },
+  "B2B-197": {
+    "fields": [
+      "expectedDiscountPct"
+    ],
+    "reason": "Regra abaixo da primeira faixa ainda precisa de decisão documental."
+  },
+  "B2B-033": {
+    "fields": [
+      "rule"
+    ],
+    "reason": "Valor sum ou replace, segundo contrato confirmado."
+  },
+  "B2B-038": {
+    "fields": [
+      "file",
+      "expectedRows",
+      "expectedError"
+    ],
+    "reason": "Arquivo no modelo XLSX oficial. expectedRows=[{code,unit,quantity}], expectedError=\"\" no válido ou expressão regular no inválido. Não gerar modelo inventado."
+  },
+  "B2B-171": {
+    "fields": [
+      "file",
+      "expectedRows",
+      "expectedError"
+    ],
+    "reason": "Arquivo no modelo XLSX oficial. expectedRows=[{code,unit,quantity}], expectedError=\"\" no válido ou expressão regular no inválido. Não gerar modelo inventado."
+  },
+  "B2B-172": {
+    "fields": [
+      "file",
+      "expectedRows",
+      "expectedError"
+    ],
+    "reason": "Arquivo no modelo XLSX oficial. expectedRows=[{code,unit,quantity}], expectedError=\"\" no válido ou expressão regular no inválido. Não gerar modelo inventado."
+  },
+  "B2B-173": {
+    "fields": [
+      "file",
+      "expectedRows",
+      "expectedError"
+    ],
+    "reason": "Arquivo no modelo XLSX oficial. expectedRows=[{code,unit,quantity}], expectedError=\"\" no válido ou expressão regular no inválido. Não gerar modelo inventado."
+  },
+  "B2B-174": {
+    "fields": [
+      "file",
+      "expectedRows",
+      "expectedError"
+    ],
+    "reason": "Arquivo no modelo XLSX oficial. expectedRows=[{code,unit,quantity}], expectedError=\"\" no válido ou expressão regular no inválido. Não gerar modelo inventado."
+  },
+  "B2B-175": {
+    "fields": [
+      "file",
+      "expectedRows",
+      "expectedError"
+    ],
+    "reason": "Arquivo no modelo XLSX oficial. expectedRows=[{code,unit,quantity}], expectedError=\"\" no válido ou expressão regular no inválido. Não gerar modelo inventado."
+  },
+  "B2B-176": {
+    "fields": [
+      "file",
+      "expectedRows",
+      "expectedError"
+    ],
+    "reason": "Arquivo no modelo XLSX oficial. expectedRows=[{code,unit,quantity}], expectedError=\"\" no válido ou expressão regular no inválido. Não gerar modelo inventado."
+  },
+  "B2B-177": {
+    "fields": [
+      "file",
+      "expectedRows",
+      "expectedError"
+    ],
+    "reason": "Arquivo no modelo XLSX oficial. expectedRows=[{code,unit,quantity}], expectedError=\"\" no válido ou expressão regular no inválido. Não gerar modelo inventado."
+  },
+  "B2B-045": {
+    "fields": [
+      "ruleReviewed",
+      "items",
+      "delivery",
+      "expectedCarrierNames"
+    ],
+    "reason": "Massa de modalidade sem vínculo/modo Exceção E, contrato confirmado. No49, também excludedProduct."
+  },
+  "B2B-049": {
+    "fields": [
+      "ruleReviewed",
+      "items",
+      "delivery",
+      "expectedCarrierNames"
+    ],
+    "reason": "Massa de modalidade sem vínculo/modo Exceção E, contrato confirmado. No49, também excludedProduct."
+  },
+  "B2B-057": {
+    "fields": [
+      "items",
+      "baseSelector",
+      "expectedBase",
+      "blocked",
+      "errorPattern"
+    ],
+    "reason": "Carrinho exato que isole o mínimo. Nem todos os centavos são atingíveis com quantidades inteiras e preços atuais; pode exigir massa descartável adicional."
+  },
+  "B2B-215": {
+    "fields": [
+      "items",
+      "baseSelector",
+      "expectedBase",
+      "blocked",
+      "errorPattern"
+    ],
+    "reason": "Carrinho exato que isole o mínimo. Nem todos os centavos são atingíveis com quantidades inteiras e preços atuais; pode exigir massa descartável adicional."
+  },
+  "B2B-216": {
+    "fields": [
+      "items",
+      "baseSelector",
+      "expectedBase",
+      "blocked",
+      "errorPattern"
+    ],
+    "reason": "Carrinho exato que isole o mínimo. Nem todos os centavos são atingíveis com quantidades inteiras e preços atuais; pode exigir massa descartável adicional."
+  },
+  "B2B-217": {
+    "fields": [
+      "items",
+      "baseSelector",
+      "expectedBase",
+      "blocked",
+      "errorPattern"
+    ],
+    "reason": "Carrinho exato que isole o mínimo. Nem todos os centavos são atingíveis com quantidades inteiras e preços atuais; pode exigir massa descartável adicional."
+  },
+  "B2B-218": {
+    "fields": [
+      "items",
+      "baseSelector",
+      "expectedBase",
+      "blocked",
+      "errorPattern"
+    ],
+    "reason": "Carrinho exato que isole o mínimo. Nem todos os centavos são atingíveis com quantidades inteiras e preços atuais; pode exigir massa descartável adicional."
+  },
+  "B2B-219": {
+    "fields": [
+      "items",
+      "baseSelector",
+      "expectedBase",
+      "blocked",
+      "errorPattern"
+    ],
+    "reason": "Carrinho exato que isole o mínimo. Nem todos os centavos são atingíveis com quantidades inteiras e preços atuais; pode exigir massa descartável adicional."
+  },
+  "B2B-220": {
+    "fields": [
+      "items",
+      "baseSelector",
+      "expectedBase",
+      "blocked",
+      "errorPattern"
+    ],
+    "reason": "Carrinho exato que isole o mínimo. Nem todos os centavos são atingíveis com quantidades inteiras e preços atuais; pode exigir massa descartável adicional."
+  },
+  "B2B-221": {
+    "fields": [
+      "items",
+      "baseSelector",
+      "expectedBase",
+      "blocked",
+      "errorPattern"
+    ],
+    "reason": "Carrinho exato que isole o mínimo. Nem todos os centavos são atingíveis com quantidades inteiras e preços atuais; pode exigir massa descartável adicional."
+  },
+  "B2B-222": {
+    "fields": [
+      "items",
+      "baseSelector",
+      "expectedBase",
+      "blocked",
+      "errorPattern"
+    ],
+    "reason": "Carrinho exato que isole o mínimo. Nem todos os centavos são atingíveis com quantidades inteiras e preços atuais; pode exigir massa descartável adicional."
+  },
+  "B2B-223": {
+    "fields": [
+      "items",
+      "baseSelector",
+      "expectedBase",
+      "blocked",
+      "errorPattern"
+    ],
+    "reason": "Carrinho exato que isole o mínimo. Nem todos os centavos são atingíveis com quantidades inteiras e preços atuais; pode exigir massa descartável adicional."
+  },
+  "B2B-224": {
+    "fields": [
+      "items",
+      "baseSelector",
+      "expectedBase",
+      "blocked",
+      "errorPattern"
+    ],
+    "reason": "Carrinho exato que isole o mínimo. Nem todos os centavos são atingíveis com quantidades inteiras e preços atuais; pode exigir massa descartável adicional."
+  },
+  "B2B-225": {
+    "fields": [
+      "items",
+      "baseSelector",
+      "expectedBase",
+      "blocked",
+      "errorPattern"
+    ],
+    "reason": "Carrinho exato que isole o mínimo. Nem todos os centavos são atingíveis com quantidades inteiras e preços atuais; pode exigir massa descartável adicional."
+  },
+  "B2B-226": {
+    "fields": [
+      "items",
+      "baseSelector",
+      "expectedBase",
+      "blocked",
+      "errorPattern"
+    ],
+    "reason": "Carrinho exato que isole o mínimo. Nem todos os centavos são atingíveis com quantidades inteiras e preços atuais; pode exigir massa descartável adicional."
+  },
+  "B2B-058": {
+    "fields": [
+      "supportConfirmed",
+      "from",
+      "to",
+      "orderRowsSelector",
+      "expectedOrderIds"
+    ],
+    "reason": "Suporte ao limite do histórico ainda não comprovado nesta build; não simular suporte com parâmetro inexistente."
+  },
+  "B2B-074": {
+    "fields": [
+      "customer"
+    ],
+    "reason": "Cliente isolado com aceite N; o caso76 persiste aceite S. Não revogar aceite via SQL automaticamente."
+  },
+  "B2B-075": {
+    "fields": [
+      "customer"
+    ],
+    "reason": "Cliente isolado com aceite N; o caso76 persiste aceite S. Não revogar aceite via SQL automaticamente."
+  },
+  "B2B-076": {
+    "fields": [
+      "customer"
+    ],
+    "reason": "Cliente isolado com aceite N; o caso76 persiste aceite S. Não revogar aceite via SQL automaticamente."
+  },
+  "B2B-120": {
+    "fields": [
+      "expectedST",
+      "selector"
+    ],
+    "reason": "Valor ST independente para a quantidade/unidade, sem usar a resposta observada como referência."
+  },
+  "B2B-123": {
+    "fields": [
+      "expectedST",
+      "selector"
+    ],
+    "reason": "Valor ST independente para a quantidade/unidade, sem usar a resposta observada como referência."
+  },
+  "B2B-122": {
+    "fields": [
+      "expectedUnit",
+      "priceSelector"
+    ],
+    "reason": "Preço final após redução de Simples e demais índices ativos."
+  },
+  "B2B-133": {
+    "fields": [
+      "quantity",
+      "addSelector"
+    ],
+    "reason": "Quantidade de brinde e seletor de inclusão no passo de brindes desta customização; considerar teto5% com tolerância2%."
+  },
+  "B2B-134": {
+    "fields": [
+      "quantity",
+      "addSelector"
+    ],
+    "reason": "Quantidade de brinde e seletor de inclusão no passo de brindes desta customização; considerar teto5% com tolerância2%."
+  },
+  "B2B-135": {
+    "fields": [
+      "quantity",
+      "addSelector"
+    ],
+    "reason": "Quantidade de brinde e seletor de inclusão no passo de brindes desta customização; considerar teto5% com tolerância2%."
+  },
+  "B2B-146": {
+    "fields": [
+      "initial",
+      "final"
+    ],
+    "reason": "Datas inválidas específicas em formato aceito pela instalação; manter vigência móvel em relação à data da execução."
+  },
+  "B2B-147": {
+    "fields": [
+      "initial",
+      "final"
+    ],
+    "reason": "Datas inválidas específicas em formato aceito pela instalação; manter vigência móvel em relação à data da execução."
+  },
+  "B2B-156": {
+    "fields": [
+      "url"
+    ],
+    "reason": "Endpoint oficial do feed e política de acesso. No157, idPattern com grupo1 contendo ID."
+  },
+  "B2B-157": {
+    "fields": [
+      "url"
+    ],
+    "reason": "Endpoint oficial do feed e política de acesso. No157, idPattern com grupo1 contendo ID."
+  },
+  "B2B-158": {
+    "fields": [
+      "url"
+    ],
+    "reason": "Endpoint oficial do feed e política de acesso. No157, idPattern com grupo1 contendo ID."
+  },
+  "B2B-159": {
+    "fields": [
+      "url"
+    ],
+    "reason": "Endpoint oficial do feed e política de acesso. No157, idPattern com grupo1 contendo ID."
+  },
+  "B2B-165": {
+    "fields": [
+      "compatibilityReviewed"
+    ],
+    "reason": "Confirmar suporte a programado com modo119. 166–169 também exigem totalQuantitySelector,scheduleQuantitySelectors,validateSelector e errorPattern/errorSelector;169 dateSelector/outsideDate;170 programmedSelector."
+  },
+  "B2B-166": {
+    "fields": [
+      "compatibilityReviewed"
+    ],
+    "reason": "Confirmar suporte a programado com modo119. 166–169 também exigem totalQuantitySelector,scheduleQuantitySelectors,validateSelector e errorPattern/errorSelector;169 dateSelector/outsideDate;170 programmedSelector."
+  },
+  "B2B-167": {
+    "fields": [
+      "compatibilityReviewed"
+    ],
+    "reason": "Confirmar suporte a programado com modo119. 166–169 também exigem totalQuantitySelector,scheduleQuantitySelectors,validateSelector e errorPattern/errorSelector;169 dateSelector/outsideDate;170 programmedSelector."
+  },
+  "B2B-168": {
+    "fields": [
+      "compatibilityReviewed"
+    ],
+    "reason": "Confirmar suporte a programado com modo119. 166–169 também exigem totalQuantitySelector,scheduleQuantitySelectors,validateSelector e errorPattern/errorSelector;169 dateSelector/outsideDate;170 programmedSelector."
+  },
+  "B2B-169": {
+    "fields": [
+      "compatibilityReviewed"
+    ],
+    "reason": "Confirmar suporte a programado com modo119. 166–169 também exigem totalQuantitySelector,scheduleQuantitySelectors,validateSelector e errorPattern/errorSelector;169 dateSelector/outsideDate;170 programmedSelector."
+  },
+  "B2B-170": {
+    "fields": [
+      "compatibilityReviewed"
+    ],
+    "reason": "Confirmar suporte a programado com modo119. 166–169 também exigem totalQuantitySelector,scheduleQuantitySelectors,validateSelector e errorPattern/errorSelector;169 dateSelector/outsideDate;170 programmedSelector."
+  },
+  "B2B-179": {
+    "fields": [
+      "order",
+      "customer",
+      "editURL",
+      "cancelSelector",
+      "confirmSelector"
+    ],
+    "reason": "Pedido descartável fora de1/2/3; B2B_ORDER_TESTS=1; cancelamento pelo fluxo suportado."
+  },
+  "B2B-180": {
+    "fields": [
+      "order",
+      "customer",
+      "editURL",
+      "saveSelector",
+      "expectedReservations"
+    ],
+    "reason": "Pedido descartável; expectedReservations inclui cdproduto,qtreserva,flativo. 180 também quantitySelector/newQuantity. Confirmar suporte a edição/inativação na instalação."
+  },
+  "B2B-181": {
+    "fields": [
+      "order",
+      "customer",
+      "editURL",
+      "saveSelector",
+      "expectedReservations"
+    ],
+    "reason": "Pedido descartável; expectedReservations inclui cdproduto,qtreserva,flativo. 180 também quantitySelector/newQuantity. Confirmar suporte a edição/inativação na instalação."
+  },
+  "B2B-182": {
+    "fields": [
+      "customers",
+      "items",
+      "product",
+      "local",
+      "expectedSuccessfulOrders"
+    ],
+    "reason": "Duas contas/contextos isolados, saldo controlado, carrinhos vazios e B2B_ORDER_TESTS=1."
+  },
+  "B2B-184": {
+    "fields": [
+      "submitURLPattern"
+    ],
+    "reason": "Endpoint específico de fechamento para simular resposta perdida depois da gravação; B2B_ORDER_TESTS=1."
+  },
+  "B2B-196": {
+    "fields": [
+      "updateURLPattern"
+    ],
+    "reason": "Endpoint específico da alteração de carrinho; não bloquear genericamente todos os pedidos HTTP."
+  },
+  "B2B-206": {
+    "fields": [
+      "customer",
+      "items",
+      "baseUnitPrice",
+      "discountSelector"
+    ],
+    "reason": "Produtos exclusivos com peso exato; conferir peso pelo cadastro, faixa aplicada e preco exibido. O checkout customizado nao exibe um rotulo de peso total."
+  },
+  "B2B-207": {
+    "fields": [
+      "customer",
+      "items",
+      "baseUnitPrice",
+      "discountSelector"
+    ],
+    "reason": "Produtos exclusivos com peso exato; conferir peso pelo cadastro, faixa aplicada e preco exibido. O checkout customizado nao exibe um rotulo de peso total."
+  },
+  "B2B-208": {
+    "fields": [
+      "customer",
+      "items",
+      "baseUnitPrice",
+      "discountSelector"
+    ],
+    "reason": "Produtos exclusivos com peso exato; conferir peso pelo cadastro, faixa aplicada e preco exibido. O checkout customizado nao exibe um rotulo de peso total."
+  },
+  "B2B-209": {
+    "fields": [
+      "customer",
+      "items",
+      "baseUnitPrice",
+      "discountSelector"
+    ],
+    "reason": "Produtos exclusivos com peso exato; conferir peso pelo cadastro, faixa aplicada e preco exibido. O checkout customizado nao exibe um rotulo de peso total."
+  },
+  "B2B-210": {
+    "fields": [
+      "customer",
+      "items",
+      "baseUnitPrice",
+      "discountSelector"
+    ],
+    "reason": "Produtos exclusivos com peso exato; conferir peso pelo cadastro, faixa aplicada e preco exibido. O checkout customizado nao exibe um rotulo de peso total."
+  },
+  "B2B-211": {
+    "fields": [
+      "customer",
+      "items",
+      "baseUnitPrice",
+      "discountSelector"
+    ],
+    "reason": "Produtos exclusivos com peso exato; conferir peso pelo cadastro, faixa aplicada e preco exibido. O checkout customizado nao exibe um rotulo de peso total."
+  },
+  "B2B-212": {
+    "fields": [
+      "customer",
+      "items",
+      "baseUnitPrice",
+      "discountSelector"
+    ],
+    "reason": "Produtos exclusivos com peso exato; conferir peso pelo cadastro, faixa aplicada e preco exibido. O checkout customizado nao exibe um rotulo de peso total."
+  },
+  "B2B-213": {
+    "fields": [
+      "customer",
+      "items",
+      "baseUnitPrice",
+      "discountSelector"
+    ],
+    "reason": "Produtos exclusivos com peso exato; conferir peso pelo cadastro, faixa aplicada e preco exibido. O checkout customizado nao exibe um rotulo de peso total."
+  },
+  "B2B-214": {
+    "fields": [
+      "customer",
+      "items",
+      "baseUnitPrice",
+      "discountSelector"
+    ],
+    "reason": "Produtos exclusivos com peso exato; conferir peso pelo cadastro, faixa aplicada e preco exibido. O checkout customizado nao exibe um rotulo de peso total."
+  },
+  "B2B-227": {
+    "fields": [
+      "items",
+      "baseSelector"
+    ],
+    "reason": "Base exata de299,99/300/300,01 segundo contrato de frete; não editar preço compartilhado para forçar o valor."
+  },
+  "B2B-228": {
+    "fields": [
+      "items",
+      "baseSelector"
+    ],
+    "reason": "Base exata de299,99/300/300,01 segundo contrato de frete; não editar preço compartilhado para forçar o valor."
+  },
+  "B2B-229": {
+    "fields": [
+      "items",
+      "baseSelector"
+    ],
+    "reason": "Base exata de299,99/300/300,01 segundo contrato de frete; não editar preço compartilhado para forçar o valor."
+  },
+  "B2B-248": {
+    "fields": [
+      "quantity",
+      "expectedTotal",
+      "totalSelector"
+    ],
+    "reason": "Quantidade válida e total independente da combinação. Para252/253, o bloqueio de crédito/inadimplência é a asserção, sem usar expectedTotal."
+  },
+  "B2B-249": {
+    "fields": [
+      "quantity",
+      "expectedTotal",
+      "totalSelector"
+    ],
+    "reason": "Quantidade válida e total independente da combinação. Para252/253, o bloqueio de crédito/inadimplência é a asserção, sem usar expectedTotal."
+  },
+  "B2B-250": {
+    "fields": [
+      "quantity",
+      "expectedTotal",
+      "totalSelector"
+    ],
+    "reason": "Quantidade válida e total independente da combinação. Para252/253, o bloqueio de crédito/inadimplência é a asserção, sem usar expectedTotal."
+  },
+  "B2B-251": {
+    "fields": [
+      "quantity",
+      "expectedTotal",
+      "totalSelector"
+    ],
+    "reason": "Quantidade válida e total independente da combinação. Para252/253, o bloqueio de crédito/inadimplência é a asserção, sem usar expectedTotal."
+  },
+  "B2B-252": {
+    "fields": [
+      "quantity",
+      "expectedTotal",
+      "totalSelector"
+    ],
+    "reason": "Quantidade válida e total independente da combinação. Para252/253, o bloqueio de crédito/inadimplência é a asserção, sem usar expectedTotal."
+  },
+  "B2B-253": {
+    "fields": [
+      "quantity",
+      "expectedTotal",
+      "totalSelector"
+    ],
+    "reason": "Quantidade válida e total independente da combinação. Para252/253, o bloqueio de crédito/inadimplência é a asserção, sem usar expectedTotal."
+  },
+  "B2B-254": {
+    "fields": [
+      "email"
+    ],
+    "reason": "E-mail/conta/serviço de homologação preparados. 254 responsePattern;255 tokeninválido/expirado;256/257 token ecnpj;257 newPassword/token de uso único. Não alterar EXPERT."
+  },
+  "B2B-255": {
+    "fields": [
+      "email"
+    ],
+    "reason": "E-mail/conta/serviço de homologação preparados. 254 responsePattern;255 tokeninválido/expirado;256/257 token ecnpj;257 newPassword/token de uso único. Não alterar EXPERT."
+  },
+  "B2B-256": {
+    "fields": [
+      "email"
+    ],
+    "reason": "E-mail/conta/serviço de homologação preparados. 254 responsePattern;255 tokeninválido/expirado;256/257 token ecnpj;257 newPassword/token de uso único. Não alterar EXPERT."
+  },
+  "B2B-257": {
+    "fields": [
+      "email"
+    ],
+    "reason": "E-mail/conta/serviço de homologação preparados. 254 responsePattern;255 tokeninválido/expirado;256/257 token ecnpj;257 newPassword/token de uso único. Não alterar EXPERT."
+  },
+  "B2B-083": {
+    "fields": [
+      "customer",
+      "product",
+      "table",
+      "previousPrice"
+    ],
+    "reason": "Produto exclusivo com percentual negativo de atualizacao, preco anterior e data vigente. Preparado por npm run data:prepare."
+  },
+  "B2B-245": {
+    "fields": [
+      "coupon"
+    ],
+    "reason": "Cupom ficticio percentual elegivel para HOMCLI4, preservando HOM5."
+  },
+  "B2B-246": {
+    "fields": [
+      "coupon"
+    ],
+    "reason": "Cupom ficticio de valor fixo elegivel para HOMCLI4, preservando HOM10REAIS."
+  }
+}

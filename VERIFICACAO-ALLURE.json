@@ -1,0 +1,17 @@
+{
+  "date": "2026-10-30",
+  "dependencies": {
+    "allure-playwright": "3.14.0",
+    "allure-js-commons": "3.14.0",
+    "allure-commandline": "2.46.1"
+  },
+  "imported_existing_results": 1,
+  "test_execution_performed": false,
+  "checks": [
+    "node --check",
+    "Allure CLI --version",
+    "generate from real existing result",
+    "idempotent report regeneration"
+  ],
+  "evidence_capture_end_to_end_verified": false
+}

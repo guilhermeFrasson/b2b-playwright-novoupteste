@@ -1,0 +1,290 @@
+{
+  "4": {
+    "name": "configEntrega",
+    "value": "{\"usa\":\"S\",\"horaMaxLimitePedido\":\"18:00\",\"nuDiasAddDataBaseInicioEntrega\":\"0\",\"exibeAbaEntrega\":\"S\",\"campoObrigatorioEndereco\":\"N\",\"usaSelecaoPeriodoEntregaCheckout\":\"S\",\"ocultaDiasIndisponiveis\":\"N\",\"ocultaSelecaoDataEntrega\":\"N\",\"ocultaTiposEntregaIndisponiveis\":\"N\",\"usaRangeDataEntrega\":\"N\",\"apresentaValorPreviaTipoEntrega\":\"S\",\"apresentaFreteGratisValorZero\":\"S\",\"ocultarValorMinimoPedidoZero\":\"N\",\"usaEnderecoCliente\":\"S\",\"usaEntregaEndereco\":\"N\",\"usaRotaEntregaCliente\":\"S\",\"validaValorMinimoStepCarrinho\":\"S\",\"apresentaFreteDestinatario\":\"S\"}"
+  },
+  "23": {
+    "name": "usaProdutoProgramado",
+    "value": "S"
+  },
+  "24": {
+    "name": "usaDestaqueProduto",
+    "value": "S"
+  },
+  "26": {
+    "name": "mostraProdutoSemEstoque",
+    "value": "S"
+  },
+  "31": {
+    "name": "configExpressaoRegular",
+    "value": "{\"complexidadeSenha\":\"^(?=.*[a-z])(?=.*[A-Z])(?=.*[0-9])(?=.{8,20}$)\",\"complexidadeEmail\":\"^(([^<>()//[//]////.,;://s@/\\\"]||(//.[^<>()//[//]////.,;://s@/\\\"]||)*)|(/\\\".||/\\\"))@((//[[0-9]{1,3}//.[0-9]{1,3}//.[0-9]{1,3}//.[0-9]{1,3}])|(([a-zA-Z//-0-9]||//.)||[a-zA-Z]{2,}))$\"}"
+  },
+  "32": {
+    "name": "configSugestaoProdutoComplementar",
+    "value": "{\"prioridade\":1,\"ordenacao\":\"NURELEVANCIA\",\"dashboard\":true,\"listProduto\":\"false\",\"detailProduto\":true,\"carrinho\":true,\"sugestoes\":true,\"resumo\":true,\"quantidadeSugestaoVenda\":\"6\",\"quantidadeSugestaoVendaMobile\":\"6\"}"
+  },
+  "33": {
+    "name": "configSugestaoProdutoPromocional",
+    "value": "{\"prioridade\":2,\"ordenacao\":\"NURELEVANCIA\",\"dashboard\":true,\"listProduto\":\"false\",\"detailProduto\":true,\"carrinho\":true,\"sugestoes\":true,\"resumo\":true,\"quantidadeSugestaoVenda\":\"6\",\"quantidadeSugestaoVendaMobile\":\"6\"}"
+  },
+  "38": {
+    "name": "configURLs",
+    "value": "{\"urlClient\": \"https://10.1.1.28:444/up-client/\", \"urlAdmin\": \"https://10.1.1.28:444/up-admin/\", \"urlServer\": \"https://10.1.1.28:444/up-server/\", \"urlWMWDados\": \"http://localhost/wmwdados\", \"erroAvisoEmailWMWDados\": \"\", \"timeoutConexaoSegundos\": \"60\", \"timeoutLeituraSegundos\": \"60\"}"
+  },
+  "40": {
+    "name": "usaMultiplosEnderecos",
+    "value": "S"
+  },
+  "42": {
+    "name": "configVendaExpressa",
+    "value": "{\"qtMinConsulta\":\"3\",\"qtLinhasAutoComplete\":\"5\",\"apresentaCodProduto\":\"S\"}"
+  },
+  "44": {
+    "name": "configSugestaoDestaqueProduto",
+    "value": "{\"prioridade\":3,\"ordenacao\":\"NURELEVANCIA\",\"dashboard\":true,\"listProduto\":\"false\",\"detailProduto\":true,\"carrinho\":true,\"sugestoes\":true,\"resumo\":true,\"quantidadeSugestaoVenda\":\"6\",\"quantidadeSugestaoVendaMobile\":\"6\"}"
+  },
+  "45": {
+    "name": "configSugestaoProdutoSimilar",
+    "value": "{\"prioridade\":\"6\",\"ordenacao\":\"NURELEVANCIA\",\"detailProduto\":true,\"quantidadeSugestaoVenda\":\"6\",\"quantidadeSugestaoVendaMobile\":\"6\"}"
+  },
+  "46": {
+    "name": "configEstoque",
+    "value": "{\"usaControleEstoqueCentralizado\": \"N\", \"usaReservaEstoque\": \"S\", \"mostraIndicadorEstoqueProduto\": \"S\", \"timeoutConexaoSegundos\": 60, \"timeoutLeituraSegundos\": 60}"
+  },
+  "49": {
+    "name": "configFrete",
+    "value": "{\"usaFrete\":\"S\",\"avisaErroSMS\":\"N\",\"avisaErroEmail\":\"N\",\"apresentaMensagemValorRestanteFreteGratis\":\"S\",\"usaEscolhaTransportadora\":\"N\",\"obrigaEscolhaTransportadora\":\"N\",\"usaPreviaFrete\":\"S\"}"
+  },
+  "57": {
+    "name": "configClonePedido",
+    "value": "{\"usa\":\"S\",\"adicionaQuandoErro\":\"N\"}"
+  },
+  "61": {
+    "name": "configCupomDesconto",
+    "value": "{\"usa\":true,\"influenciaValorMinimoPedido\":true}"
+  },
+  "62": {
+    "name": "configSlideshow",
+    "value": "{\"usaPopup\":true,\"escondeMiniaturasQuandoUmaFoto\":true}"
+  },
+  "67": {
+    "name": "configSessao",
+    "value": "{\"usaEmpresaSessao\":\"N\",\"usaSelecaoAutomatica\":\"N\",\"quantidadeRegistros\":\"0\",\"usaSaudacaoIconeUsuarioLogado\":\"S\",\"usaSaudacaoIconeUsuarioLogadoPeriodo\":\"S\",\"usaConfirmacaoSairSistema\":\"S\",\"usaConfirmacaoTrocaCliente\":\"S\",\"apresentaEmpresaSelecionadaHeader\":\"S\"}"
+  },
+  "69": {
+    "name": "configDescontoQuantidade",
+    "value": "{\"usa\":\"S\",\"exibeMensagemComboUnidadeElementar\":\"N\",\"calculaDescontoPrecoFinal\":\"S\",\"carregaQuantidadeAutomaticamente\":\"N\",\"exibeTabelaDescontosDetalheProduto\":\"S\"}"
+  },
+  "74": {
+    "name": "configMensagemEconomia",
+    "value": "{\"usaMensagem\":\"S\",\"mostraCalculoComQuantidade\":\"S\",\"apresentaMensagemUnidadePadrao\":\"N\"}"
+  },
+  "77": {
+    "name": "configMinhaConta",
+    "value": "{\"cliente\":\"S\",\"endereco\":{\"cadastro\":\"S\",\"edicao\":\"S\"}}"
+  },
+  "81": {
+    "name": "configTipoPagamento",
+    "value": "{\"usaTipoPagamento\":\"S\",\"usaMsgPercentualIndice\":\"S\",\"usaMsgValorIndice\":\"S\",\"usaVlMinimoCondPedido\":\"N\",\"exibeAbaPagamentos\":\"S\",\"usaRestricaoCondicaoPagamentoCliente\":\"S\"}"
+  },
+  "82": {
+    "name": "configDescontoPromocional",
+    "value": "{\"descPorCondicao\":false,\"usa\":\"S\"}"
+  },
+  "83": {
+    "name": "configFilesUpClient",
+    "value": "{\"Principal\": \"C:\\\\WMW\\\\ferramentas\\\\b2b-prd\\\\webapps\\\\up-client\\\\custom\\\\config\\\\up.config-4.03.0.js\", \"Custom\": \"C:\\\\WMW\\\\ferramentas\\\\b2b-prd\\\\data\\\\wmw\\\\b2b\\\\custom\\\\up-client\\\\up.config.custom.js\"}"
+  },
+  "84": {
+    "name": "configFilesUpAdmin",
+    "value": "{\"Principal\": \"C:\\\\WMW\\\\ferramentas\\\\b2b-prd\\\\webapps\\\\up-admin\\\\custom\\\\config\\\\up.admin.js\", \"Custom\": \"C:\\\\WMW\\\\ferramentas\\\\b2b-prd\\\\data\\\\wmw\\\\b2b\\\\custom\\\\up-admin\\\\up.admin.custom.js\"}"
+  },
+  "90": {
+    "name": "configNegociacaoProduto",
+    "value": "{\"atualizaPrecoPelaQuantidade\":\"S\",\"notificaEmailPrecoNegativo\":\"N\"}"
+  },
+  "91": {
+    "name": "configCarouselProduto",
+    "value": "{\"showControls\":true}"
+  },
+  "92": {
+    "name": "configExibeValorUnitario",
+    "value": "{\"usaAcimaValorProduto\":\"N\",\"usaAbaixoValorProduto\":\"S\",\"usaDestaquePreco\":\"S\"}"
+  },
+  "94": {
+    "name": "configCarrinho",
+    "value": "{\"quantidadeExibicaoProdutos\":10,\"exibeItensStepPagamento\":true,\"exibeItensAposTipoPagamento\":true,\"exibeBotaoNavegacaoAcima\":true,\"carrinhoClick\":true,\"exibeCampoObservacao\":true,\"exibeAvisoTempoCarrinhoAbandonado\":\"N\",\"usaProdutoInsercaoPopup\":true,\"usaImportacaoXlsx\":true,\"apresentaSKUListaProduto\":true,\"apresentaSKUProdutoCarrinho\":true,\"limiteAvisoProdutosCarrinho\":250,\"limiteBloqueioProdutosCarrinho\":300}"
+  },
+  "95": {
+    "name": "configCartaoCredito",
+    "value": "{\"shopperStatement\":\"N\",\"usa\":\"N\",\"usaDadosFaturamentoCartao\":\"N\"}"
+  },
+  "96": {
+    "name": "configGateway",
+    "value": "{\"usa\":\"N\",\"wmwUser\":\"N\",\"wmwPassword\":\"N\",\"urlAuthorize\":\"N\",\"urlCapture\":\"N\",\"urlCancel\":\"N\",\"urlRefund\":\"N\",\"urlSession\":\"N\",\"urlListOneClickCards\":\"N\",\"urlDisableOneClickCard\":\"N\",\"urlNotification\":\"N\",\"urlAccessToken\":\"N\",\"gatewayUser\":\"N\",\"gatewayPassword\":\"N\",\"email\":\"N\",\"token\":\"N\",\"merchantId\":\"N\",\"merchantKey\":\"N\",\"environment\":\"N\",\"gatewayName\":\"N\",\"nuTentativaCaptura\":\"1\"}"
+  },
+  "104": {
+    "name": "configDestaqueReducaoPreco",
+    "value": "{\"apresentaPrecoAnterior\":\"S\",\"apresentaSeloReducaoPreco\":\"S\",\"pctMininmoReducaoPreco\":\"0\",\"nuDiasMaximoDestaqueReducaoPreco\":\"365\",\"usaPrecoAnteriorProdutoFracionado\":\"N\"}"
+  },
+  "120": {
+    "name": "configProdutoUnidadeProduto",
+    "value": "{\"usa\":\"S\",\"usaConversaoUnidadeUnica\":\"N\",\"cdUnidadePadrao\":\"HOMUN\",\"usaUnidadeFracao\":\"N\",\"usaMultiploEspecial\":\"N\"}"
+  },
+  "125": {
+    "name": "configStatusProduto",
+    "value": "{\"usa\":\"S\"}"
+  },
+  "126": {
+    "name": "configPesoProduto",
+    "value": "{\"usa\":\"S\",\"mostraIndicacaoPeso\":\"S\"}"
+  },
+  "128": {
+    "name": "usaReferenciaProduto",
+    "value": "S"
+  },
+  "131": {
+    "name": "configIndiceCliente",
+    "value": "{\"apresentaIndiceComercial\":\"S\",\"apresentaIndiceFinanceiro\":\"S\"}"
+  },
+  "142": {
+    "name": "configFechamentoPedido",
+    "value": "{\"geraReservaEstoqueAsyncrono\":\"S\",\"integraPedidoAsyncrono\":\"S\",\"validaPedidoDuplicado\":\"S\",\"tempoValidacaoDuplicidadePedido\":\"300\",\"intervaloLimpezaPedidosFinalizados\":\"30\"}"
+  },
+  "144": {
+    "name": "configDescontoProgressivo",
+    "value": "{\"usa\":\"S\",\"ignoraDescontoProgressivoEmProdutosComDesconto\":\"S\",\"exibeMensagemFaixaDescontoProgressivo\":\"S\",\"exibeMensagemProximaFaixaDesconto\":\"S\",\"exibeComposicaoDesconto\":\"S\",\"exibeMensagemIgnoraDescontoProgressivo\":\"S\"}"
+  },
+  "146": {
+    "name": "configCompartilharConteudo",
+    "value": "{\"usa\":\"S\",\"copiarLink\":\"S\",\"email\":\"N\",\"whatsApp\":\"N\",\"facebook\":\"N\",\"facebookAppId\":\"N\",\"exibeListaProduto\":\"S\",\"exibeOferta\":\"N\",\"exibeDetalheProduto\":\"S\",\"exibeCardLista\":\"S\",\"exibeCardSugestao\":\"S\"}"
+  },
+  "148": {
+    "name": "configFavoritos",
+    "value": "{\"usa\":\"S\"}"
+  },
+  "5": {
+    "name": "configPesoPallet",
+    "value": "{\"min\":\"0\",\"max\":\"600\"}"
+  },
+  "6": {
+    "name": "configVolumePallet",
+    "value": "{\"min\":\"0\",\"max\":\"1.44\"}"
+  },
+  "16": {
+    "name": "configImportaProdutoFoto",
+    "value": "{\"importDirectory\":\"C:\\\\WMW\\\\ferramentas\\\\b2b-prd\\\\webapps\\\\up-client\\\\custom\\\\homologacao\\\\fotos\",\"minImportSize\":\"200\",\"maxImportSize\":\"1000\",\"usaDefaultSync\":true,\"ignoraErroImportacao\":false,\"usaSubDirectory\":false,\"usaCdProdutoFotoUpperCase\":true,\"usaMonitoramentoDiretorio\":false}"
+  },
+  "27": {
+    "name": "configSaldoCreditoCliente",
+    "value": "{\"alertaVenda\":\"S\",\"bloqueiaVenda\":\"S\",\"percentualUsadoAlerta\":\"S\",\"validacaoSaldoCliente\":\"S\",\"apresentaAvisoCarrinho\":\"S\",\"nuDiasIntervaloNotificacao\":\"N\",\"apresentaLimiteCreditoVendaHeader\":\"S\",\"apresentaLimiteCreditoConsigHeader\":\"S\",\"apresentaLimiteCreditoVendaExtrato\":\"S\",\"apresentaLimiteCreditoConsigExtrato\":\"S\",\"usaValidacaoSaldoConsigCliente\":\"S\"}"
+  },
+  "28": {
+    "name": "configInadimplenciaCliente",
+    "value": "{\"diasAlerta\":\"3\",\"diasBloqueio\":\"7\",\"nuDiasIntervaloNotificacao\":\"N\"}"
+  },
+  "34": {
+    "name": "configSugestaoProdutoParaVoce",
+    "value": "{\"prioridade\":4,\"ordenacao\":\"NURELEVANCIA\",\"dashboard\":true,\"listProduto\":true,\"detailProduto\":true,\"carrinho\":true,\"sugestoes\":true,\"resumo\":true,\"quantidadeMinSugestaoVenda\":1,\"quantidadeSugestaoVendaMobile\":6,\"quantidadeSugestaoVenda\":6}"
+  },
+  "35": {
+    "name": "configSugestaoHistoricoPedido",
+    "value": "{\"prioridade\":5,\"ordenacao\":\"NURELEVANCIA\",\"dashboard\":true,\"listProduto\":true,\"detailProduto\":true,\"carrinho\":true,\"sugestoes\":true,\"resumo\":true,\"quantidadeSugestaoVenda\":6,\"quantidadeSugestaoVendaMobile\":6}"
+  },
+  "36": {
+    "name": "configPedidoRecorrente",
+    "value": "{\"alertaUsuarioEmail\":\"N\",\"alertaUsuarioNotificacao\":\"S\",\"diasPreviosAvisoRecorrencia\":\"3\",\"diasPreviosGeracaoRecorrencia\":\"2\",\"diasCancelamentoRecorrencia\":\"1\",\"usaSelecaoPeriodoEntrega\":\"S\",\"usaTermosUso\":\"S\",\"diasInicioVigencia\":\"2\",\"emailErro\":\"\"}"
+  },
+  "51": {
+    "name": "usaIndiceTabelaPreco",
+    "value": "S"
+  },
+  "59": {
+    "name": "configPrecoProduto",
+    "value": "{\"aplicaIndicesNaUnidadePadrao\":\"S\",\"arredondaCimaUnidadeAlternativa\":\"S\",\"arredondaSomenteAposConversaoQuantidade\":\"N\",\"usaMultiplasTabelaPrecoCliente\":\"S\"}"
+  },
+  "64": {
+    "name": "usaIndiceFinanceiroNoValorTotal",
+    "value": "S"
+  },
+  "66": {
+    "name": "configBanner",
+    "value": "{\"autoplay\":true,\"autoplayTimeout\":5000,\"loop\":true,\"random\":false,\"quantidadeImagens\":5,\"bannerHeight\":400,\"autoPlay\":true,\"bannerUploadResizeHeight\":400,\"usaBanner\":true}"
+  },
+  "70": {
+    "name": "usaProdutoPallet",
+    "value": "S"
+  },
+  "73": {
+    "name": "configReplicaDadosTodasEmpresas",
+    "value": "{\"termosUso\":true}"
+  },
+  "85": {
+    "name": "configBrinde",
+    "value": "{\"usaBrinde\":\"S\",\"tolerancia\":2}"
+  },
+  "101": {
+    "name": "configApiProdutos",
+    "value": "{\"empresa\":\"1\",\"tabelaPreco\":\"HOMTP1\",\"localEstoque\":\"1\",\"buscaProdutoSemEstoque\":true,\"buscaProdutoSemFoto\":true,\"tituloXml\":\"Catalogo ficticio de homologacao B2B\",\"descricaoXml\":\"Produtos ficticios sem comercializacao real\",\"concatenaCdEmpresa\":true}"
+  },
+  "103": {
+    "name": "configTributacao",
+    "value": "{\"usaIPI\":\"S\",\"apresentaValorIPI\":\"S\",\"usaReducaoOptanteSimples\":\"S\",\"nuCasasDecimais\":\"2\",\"nuCasasDecimaisArmazenamento\":\"2\",\"aplicaSTProduto\":\"S\",\"apresentaSTTotalPedido\":\"S\",\"apresentaSTTotalCarrinho\":\"S\",\"modoCalculoStProduto\":\"0\",\"naoConsideraIPIPrecoProdutoCard\":\"N\",\"apresentaDestaqueIPIProduto\":\"S\",\"apresentaPrecoSemIPICarrinho\":\"S\",\"apresentaPercentualIPICarrinho\":\"S\",\"apresentaPercentualICMSCarrinho\":\"S\",\"apresentaPercentualIPIPedido\":\"S\",\"apresentaPercentualICMSPedido\":\"S\",\"apresentaAlertaImpostoCarrinho\":\"S\",\"apresentaPrecoSemIPIPedido\":\"S\",\"nmProcedureST\":\"N\",\"apresentaSubtotalST\":\"S\",\"timeoutConexaoSegundos\":\"60\",\"timeoutLeituraSegundos\":\"60\",\"timeoutExecucaoProcedureCalculoTributacaoSegundos\":\"300\",\"apresentaSTCarrinho\":\"S\"}"
+  },
+  "110": {
+    "name": "usaOfertaMenuProduto",
+    "value": "{\"usa\":\"S\",\"habilitaOfertaProdutoSemFoto\":\"S\"}"
+  },
+  "116": {
+    "name": "usaBonificacao",
+    "value": "S"
+  },
+  "118": {
+    "name": "configAcessoPublico",
+    "value": "{\"usa\":\"N\",\"usuario\":\"HOMPUB\",\"empresa\":\"1\",\"cliente\":\"HOMCLIPUB\",\"mostraPrecoProduto\":\"S\",\"mostraSelosDestaqueProduto\":\"S\",\"mostraEstoque\":\"S\",\"mostraStatusProduto\":\"S\",\"mostraPrecoProdutoDetalhe\":\"S\",\"mostraIndicadorEstoqueProduto\":\"S\",\"usaMultiplasEmpresasAcessoPublico\":\"N\",\"mostraDescontoQuantidade\":\"S\",\"mostraSelosDescontoProduto\":\"S\",\"mostraSeloIpiProduto\":\"S\",\"mostraSeloAtualizacaoPrecoProduto\":\"S\"}"
+  },
+  "119": {
+    "name": "configVendaLocalEstoqueTipoPedido",
+    "value": "{\"usa\":\"S\",\"usaEncomendaProduto\":\"S\",\"mostraRelatorioPendencia\":true}"
+  },
+  "121": {
+    "name": "configProdutoPerfilRelevancia",
+    "value": "{\"usa\":\"S\"}"
+  },
+  "129": {
+    "name": "configDescontoFaixaPeso",
+    "value": "{\"usa\":\"S\",\"apresentaProximoDescontoAtingivel\":\"S\",\"apresentaDescontoAtingido\":\"S\",\"apresentaPopupConfirmacao\":\"S\"}"
+  },
+  "130": {
+    "name": "usaCashBackCliente",
+    "value": "{\"usa\":\"S\"}"
+  },
+  "132": {
+    "name": "configDestaqueCondicaoPreco",
+    "value": "{\"usa\":\"S\",\"apresentaSelo\":\"S\",\"cdTipoPagamentoAVista\":\"HOMMANUAL\",\"cdTipoPagamentoPix\":\"HOMPIX\",\"cdTipoPagamentoBoleto\":\"HOMBOL\",\"cdTipoPagamentoCartao\":\"HOMCARD\",\"cdBandeiraPadrao\":\"HOMF2CARD\"}"
+  },
+  "136": {
+    "name": "apresentaCarrosseisDinamicos",
+    "value": "S"
+  },
+  "138": {
+    "name": "configPoliticaPrivacidade",
+    "value": "{\"usaControlePoliticaPrivacidade\":\"S\",\"apresentaPoliticaPrivacidadeCadastroNovoCliente\":\"S\",\"deslogaPoliticaPrivacidadeRejeitada\":\"S\"}"
+  },
+  "143": {
+    "name": "configRede",
+    "value": "{\"usa\":\"S\"}"
+  },
+  "145": {
+    "name": "configVlMinPedidoCliente",
+    "value": "{\"usa\":\"S\"}"
+  },
+  "147": {
+    "name": "configPedido",
+    "value": "{\"usaMultiplosRastreios\":\"S\"}"
+  },
+  "14": {
+    "name": "configTipoPedido",
+    "value": "{\"normal\":\"VN\",\"programado\":\"2\",\"consignado\":\"CN\"}"
+  }
+}

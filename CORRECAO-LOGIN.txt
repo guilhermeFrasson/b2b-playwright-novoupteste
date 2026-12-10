@@ -1,0 +1,1 @@
+Revisão atual: PRM118 usa=N. Abrir raiz /up-client/, verificar formulário direto em .up-header-public, ausência de HOMPUB e proteção do catálogo. Casos exclusivos de modo público bloqueados por pré-condição. Sem execução de testes.

@@ -1,0 +1,26 @@
+{
+  "registered_cases": 262,
+  "specific_case_bindings": 262,
+  "legacy_migrated": 65,
+  "new": 197,
+  "cases_requiring_additional_fixture": 86,
+  "cases_without_additional_fixture_file": 176,
+  "execution_status": "NÃO EXECUTADO",
+  "verification": "Somente revisão estática e node --check; não executado Playwright nem consultas ao ambiente.",
+  "limitations": [
+    "A existência de handler não prova que todos os seletores/fluxos funcionam nesta instalação.",
+    "Os66 condicionais do catálogo não são a contagem de dependências da automação; outros casos exigem oráculos/seletores adicionais.",
+    "Alguns testes agrupados cobrem partes do cenário amplo; cobertura integral exige revisão após execução."
+  ],
+  "anonymous_access": "disabled",
+  "public_only_cases_blocked": [
+    "B2B-068",
+    "B2B-069",
+    "B2B-070",
+    "B2B-071",
+    "B2B-072",
+    "B2B-073",
+    "B2B-094"
+  ],
+  "login_revision_verified": "Somente sintaxe/estrutura; sem execução"
+}

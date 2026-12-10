@@ -1,0 +1,11 @@
+{
+  "syntax": "node --check: todos os arquivos .cjs aceitos",
+  "json": "todos os JSON parseáveis",
+  "bindings": "262 IDs únicos com funções específicas",
+  "dependency_lock": "compatível com package.json",
+  "executed_playwright": false,
+  "contacted_application": false,
+  "contacted_database": false,
+  "credentials_included": false,
+  "note": "Revisão estática; não comprova comportamento ou cobertura integral."
+}

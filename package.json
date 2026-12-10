@@ -1,0 +1,26 @@
+{
+  "name": "wmw-b2b-novoupteste",
+  "version": "2.0.0",
+  "private": true,
+  "scripts": {
+    "data:prepare": "node scripts/prepare-fictional-data.cjs",
+    "test": "node scripts/run-tests.cjs",
+    "test:smoke": "node scripts/run-tests.cjs --grep @smoke",
+    "test:consulta": "node scripts/run-tests.cjs --grep @consulta",
+    "test:headed": "node scripts/run-tests.cjs --headed",
+    "test:ui": "playwright test --ui",
+    "report": "playwright show-report",
+    "test:relatorio": "node scripts/run-tests.cjs",
+    "allure:gerar": "node scripts/allure.cjs generate",
+    "allure:abrir": "node scripts/allure.cjs open",
+    "allure:importar-atual": "node scripts/import-current-results.cjs"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.64.1",
+    "allure-commandline": "2.46.1",
+    "allure-js-commons": "3.14.0",
+    "allure-playwright": "3.14.0",
+    "dotenv": "^17.2.3",
+    "pg": "^8.23.1"
+  }
+}
